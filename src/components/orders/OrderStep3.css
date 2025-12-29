@@ -1,0 +1,42 @@
+.order-section {
+  margin-bottom: 1.5rem;
+}
+
+.order-section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.order-confirm-image {
+  width: 6rem;
+  height: 6rem;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.order-product-info h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.order-product-info p {
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.address-display {
+  background-color: #f9fafb;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.address-name {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.address-display p {
+  margin-bottom: 0.25rem;
+}
